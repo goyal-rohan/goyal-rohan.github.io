@@ -34,6 +34,9 @@ My main interest is in error correction, proof systems, and more generally theor
   FOCS 2026 Workshop<br>
   Co-organized with [Joshua Brakensiek](https://jbrakensiek.github.io/) and [Venkatesan Guruswami](https://people.eecs.berkeley.edu/~venkatg/).
 
+# [AI Papers](https://goyal-rohan.github.io/ai-papers/)
+A repository for some AI generated results on problems I care about. They have not been verified or checked in any capacity.
+
 # Teaching (MIT):
 
 ## Fall 2026:
